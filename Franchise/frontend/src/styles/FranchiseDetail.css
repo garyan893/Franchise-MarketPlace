@@ -1,0 +1,356 @@
+/* src/styles/FranchiseDetail.css */
+:root {
+  --primary-color: #6366f1;
+  --primary-dark: #4f46e5;
+  --success-color: #10b981;
+  --danger-color: #ef4444;
+  --warning-color: #f59e0b;
+  --info-color: #3b82f6;
+  --light-gray: #f3f4f6;
+  --border-gray: #e5e7eb;
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+}
+
+.franchise-detail-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, #f9fafb, white);
+  min-height: calc(100vh - 80px);
+}
+
+.franchise-header {
+  margin-bottom: 40px;
+}
+
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.franchise-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.franchise-image:hover {
+  transform: scale(1.02);
+}
+
+.franchise-content h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+  color: var(--text-dark);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.franchise-meta {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.franchise-meta .category {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.franchise-meta .rating {
+  color: var(--warning-color);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-light);
+  margin-bottom: 40px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: var(--light-gray);
+  border-radius: 12px;
+  border: 1px solid var(--border-gray);
+}
+
+.detail-item {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-gray);
+}
+
+.detail-item h3 {
+  margin: 0 0 10px 0;
+  color: var(--primary-color);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-item p {
+  margin: 0;
+  font-size: 18px;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.section {
+  margin-bottom: 40px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid var(--border-gray);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.section p {
+  color: var(--text-light);
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.vendor-info {
+  background: linear-gradient(135deg, var(--light-gray), white);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  border: 1px solid var(--border-gray);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.vendor-info h3 {
+  margin-top: 0;
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.vendor-info p {
+  margin: 10px 0;
+  color: var(--text-light);
+  font-size: 15px;
+}
+
+.action-section {
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+  border: 1px solid var(--border-gray);
+}
+
+.btn-large {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+}
+
+.apply-form {
+  margin-top: 20px;
+}
+
+.apply-form h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.apply-form .form-group {
+  margin-bottom: 20px;
+}
+
+.apply-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.apply-form textarea,
+.apply-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid var(--border-gray);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+.apply-form textarea:focus,
+.apply-form input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.button-group .btn {
+  flex: 1;
+  padding: 12px 24px;
+}
+
+.alert-info {
+  background-color: #eff6ff;
+  color: #1e40af;
+  padding: 15px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #bfdbfe;
+}
+
+.alert-info a {
+  color: #1e40af;
+  font-weight: 600;
+}
+
+/* Premium detail polish */
+:root {
+  --primary-color: #0f766e;
+  --primary-dark: #115e59;
+  --text-dark: #111827;
+  --text-light: #64748b;
+  --border-gray: #d9e2ec;
+  --light-gray: #f5f7fb;
+}
+
+.franchise-detail-container {
+  background: transparent;
+}
+
+.image-gallery {
+  grid-template-columns: 1.4fr repeat(2, minmax(180px, 1fr));
+}
+
+.franchise-image {
+  border-radius: 8px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.14);
+}
+
+.franchise-image:first-child {
+  grid-row: span 2;
+  height: 100%;
+  min-height: 420px;
+}
+
+.franchise-content h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  letter-spacing: 0;
+}
+
+.details-grid,
+.section,
+.vendor-info,
+.action-section {
+  border-radius: 8px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.09);
+}
+
+.franchise-meta .category {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+@media (max-width: 760px) {
+  .image-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .franchise-image:first-child {
+    min-height: 280px;
+  }
+}
+
+.reviews-section {
+  background: white;
+  border: 1px solid var(--border-gray);
+  border-radius: 8px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.09);
+  padding: 28px;
+  margin-bottom: 40px;
+}
+
+.review-form {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.star-picker button {
+  border: 0;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.star-picker button.active {
+  color: #d97706;
+}
+
+.review-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border-gray);
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.reviews-list {
+  display: grid;
+  gap: 14px;
+}
+
+.review-item {
+  border-top: 1px solid var(--border-gray);
+  padding-top: 14px;
+}
+
+.review-item div {
+  display: flex;
+  justify-content: space-between;
+  color: #d97706;
+}
+
+.review-item strong {
+  color: var(--text-dark);
+}
